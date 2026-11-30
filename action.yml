@@ -1,0 +1,7 @@
+name: H1 inert lock action
+description: Prints a fixed synthetic marker only
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: printf '%s\n' 'H1_LOCKED_SAFE_20261201'
